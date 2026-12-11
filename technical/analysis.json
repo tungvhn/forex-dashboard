@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-10T13:16:21.404686+00:00",
+  "generated_at": "2026-12-11T13:58:39.515545+00:00",
   "currency_bias": {
     "USD": "bull",
     "EUR": "neutral",
-    "GBP": "bull",
+    "GBP": "bear",
     "AUD": "bear",
-    "JPY": "bear",
-    "SGD": "bull",
-    "CAD": "neutral",
-    "XAU": "bull"
+    "JPY": "bull",
+    "SGD": "neutral",
+    "CAD": "bull",
+    "XAU": "bear"
   },
   "pairs": [
     {
       "pair": "USDJPY",
-      "price": "161.23",
-      "change_pct": 0.0507,
-      "bias": "bull",
-      "priority": true,
-      "rsi": 65.4,
+      "price": "161.19",
+      "change_pct": -0.3065,
+      "bias": "neutral",
+      "priority": false,
+      "rsi": 53.1,
       "ma_label": "Bullish",
       "ma_bull": [
         true,
@@ -25,112 +25,121 @@
         true
       ],
       "pivots": {
-        "pp": "161.17",
-        "r1": "161.67",
-        "r2": "162.19",
-        "s1": "160.65",
-        "s2": "160.16"
+        "pp": "161.38",
+        "r1": "162.01",
+        "r2": "162.35",
+        "s1": "161.05",
+        "s2": "160.41"
       },
-      "note": "Trên PP, tất cả MA hỗ trợ, RSI tích cực, → bias tăng",
-      "entry": "161.23",
-      "sl": "160.65",
-      "tp1": "161.67"
+      "note": "Dưới PP, tất cả MA hỗ trợ, đang giảm mạnh, → chờ tín hiệu"
     },
     {
       "pair": "EURUSD",
-      "price": "1.08546",
-      "change_pct": -0.2601,
-      "bias": "neutral",
-      "priority": false,
-      "rsi": 46.8,
-      "ma_label": "Mixed",
+      "price": "1.08102",
+      "change_pct": 0.4404,
+      "bias": "bear",
+      "priority": true,
+      "rsi": 44.3,
+      "ma_label": "Bearish",
       "ma_bull": [
         false,
-        true,
+        false,
         false
       ],
       "pivots": {
-        "pp": "1.08632",
-        "r1": "1.09118",
-        "r2": "1.09410",
-        "s1": "1.08340",
-        "s2": "1.07854"
+        "pp": "1.08074",
+        "r1": "1.08541",
+        "r2": "1.09444",
+        "s1": "1.07171",
+        "s2": "1.06704"
       },
-      "note": "Dưới PP, 1/3 MA hỗ trợ, → chờ tín hiệu"
+      "note": "Trên PP, dưới tất cả MA, đang tăng mạnh, → bias giảm",
+      "entry": "1.08102",
+      "sl": "1.08541",
+      "tp1": "1.07171"
     },
     {
       "pair": "GBPUSD",
-      "price": "1.30108",
-      "change_pct": -0.2813,
-      "bias": "neutral",
-      "priority": false,
-      "rsi": 48.5,
-      "ma_label": "Mixed",
+      "price": "1.29475",
+      "change_pct": 0.2633,
+      "bias": "bear",
+      "priority": true,
+      "rsi": 41.2,
+      "ma_label": "Bearish",
       "ma_bull": [
         false,
-        true,
+        false,
         false
       ],
       "pivots": {
-        "pp": "1.30274",
-        "r1": "1.30826",
-        "r2": "1.31179",
-        "s1": "1.29921",
-        "s2": "1.29369"
+        "pp": "1.29602",
+        "r1": "1.30120",
+        "r2": "1.31109",
+        "s1": "1.28613",
+        "s2": "1.28095"
       },
-      "note": "Dưới PP, 1/3 MA hỗ trợ, → chờ tín hiệu"
+      "note": "Sát PP từ dưới, dưới tất cả MA, → bias giảm",
+      "entry": "1.29475",
+      "sl": "1.30120",
+      "tp1": "1.28613"
     },
     {
       "pair": "AUDJPY",
-      "price": "106.14",
-      "change_pct": -0.1076,
-      "bias": "neutral",
-      "priority": false,
-      "rsi": 54.9,
-      "ma_label": "Mixed",
+      "price": "105.26",
+      "change_pct": 0.0445,
+      "bias": "bear",
+      "priority": true,
+      "rsi": 41.6,
+      "ma_label": "Bearish",
       "ma_bull": [
-        true,
-        true,
+        false,
+        false,
         false
       ],
       "pivots": {
-        "pp": "106.16",
-        "r1": "106.65",
-        "r2": "107.06",
-        "s1": "105.75",
-        "s2": "105.26"
+        "pp": "105.58",
+        "r1": "106.01",
+        "r2": "106.82",
+        "s1": "104.78",
+        "s2": "104.35"
       },
-      "note": "Sát PP từ dưới, 2/3 MA hỗ trợ, → chờ tín hiệu"
+      "note": "Dưới PP, dưới tất cả MA, → bias giảm",
+      "entry": "105.26",
+      "sl": "106.01",
+      "tp1": "104.78"
     },
     {
       "pair": "USDSGD",
-      "price": "1.29288",
-      "change_pct": 0.0457,
-      "bias": "neutral",
-      "priority": false,
-      "rsi": 47.3,
-      "ma_label": "Mixed",
+      "price": "1.29638",
+      "change_pct": -0.0994,
+      "bias": "bull",
+      "priority": true,
+      "rsi": 58.1,
+      "ma_label": "Bullish",
       "ma_bull": [
-        false,
-        false,
+        true,
+        true,
         true
       ],
       "pivots": {
-        "pp": "1.29329",
-        "r1": "1.29485",
-        "r2": "1.29740",
-        "s1": "1.29074",
-        "s2": "1.28918"
+        "pp": "1.29565",
+        "r1": "1.29988",
+        "r2": "1.30205",
+        "s1": "1.29348",
+        "s2": "1.28925"
       },
-      "note": "Sát PP từ dưới, 1/3 MA hỗ trợ, → chờ tín hiệu"
+      "note": "Trên PP, tất cả MA hỗ trợ, → bias tăng",
+      "entry": "1.29638",
+      "sl": "1.29348",
+      "tp1": "1.29988"
     },
     {
       "pair": "AUDUSD",
-      "price": "0.65831",
-      "change_pct": -0.1653,
+      "price": "0.65301",
+      "change_pct": 0.3488,
       "bias": "bear",
       "priority": true,
-      "rsi": 49.0,
+      "rsi": 41.4,
       "ma_label": "Bearish",
       "ma_bull": [
         false,
@@ -138,24 +147,24 @@
         false
       ],
       "pivots": {
-        "pp": "0.65881",
-        "r1": "0.66253",
-        "r2": "0.66569",
-        "s1": "0.65565",
-        "s2": "0.65193"
+        "pp": "0.65392",
+        "r1": "0.65742",
+        "r2": "0.66413",
+        "s1": "0.64721",
+        "s2": "0.64371"
       },
-      "note": "Sát PP từ dưới, dưới tất cả MA, → bias giảm",
-      "entry": "0.65831",
-      "sl": "0.66253",
-      "tp1": "0.65565"
+      "note": "Sát PP từ dưới, dưới tất cả MA, đang tăng mạnh, → bias giảm",
+      "entry": "0.65301",
+      "sl": "0.65742",
+      "tp1": "0.64721"
     },
     {
       "pair": "AUDSGD",
-      "price": "0.85114",
-      "change_pct": -0.1009,
+      "price": "0.84655",
+      "change_pct": 0.2546,
       "bias": "bear",
       "priority": true,
-      "rsi": 47.9,
+      "rsi": 41.9,
       "ma_label": "Bearish",
       "ma_bull": [
         false,
@@ -163,68 +172,24 @@
         false
       ],
       "pivots": {
-        "pp": "0.85195",
-        "r1": "0.85531",
-        "r2": "0.85856",
-        "s1": "0.84870",
-        "s2": "0.84534"
+        "pp": "0.84727",
+        "r1": "0.85049",
+        "r2": "0.85656",
+        "s1": "0.84120",
+        "s2": "0.83798"
       },
       "note": "Sát PP từ dưới, dưới tất cả MA, → bias giảm",
-      "entry": "0.85114",
-      "sl": "0.85531",
-      "tp1": "0.84870"
+      "entry": "0.84655",
+      "sl": "0.85049",
+      "tp1": "0.84120"
     },
     {
       "pair": "AUDCAD",
-      "price": "0.94169",
-      "change_pct": -0.1644,
-      "bias": "neutral",
-      "priority": false,
-      "rsi": 58.7,
-      "ma_label": "Mixed",
-      "ma_bull": [
-        true,
-        true,
-        false
-      ],
-      "pivots": {
-        "pp": "0.94186",
-        "r1": "0.94701",
-        "r2": "0.95093",
-        "s1": "0.93794",
-        "s2": "0.93279"
-      },
-      "note": "Sát PP từ dưới, 2/3 MA hỗ trợ, → chờ tín hiệu"
-    },
-    {
-      "pair": "EURAUD",
-      "price": "1.64828",
-      "change_pct": -0.1145,
-      "bias": "neutral",
-      "priority": false,
-      "rsi": 49.5,
-      "ma_label": "Mixed",
-      "ma_bull": [
-        false,
-        true,
-        true
-      ],
-      "pivots": {
-        "pp": "1.64966",
-        "r1": "1.65390",
-        "r2": "1.65742",
-        "s1": "1.64614",
-        "s2": "1.64190"
-      },
-      "note": "Dưới PP, 2/3 MA hỗ trợ, → chờ tín hiệu"
-    },
-    {
-      "pair": "EURGBP",
-      "price": "0.83414",
-      "change_pct": 0.0048,
-      "bias": "neutral",
-      "priority": false,
-      "rsi": 45.0,
+      "price": "0.93748",
+      "change_pct": -0.0043,
+      "bias": "bear",
+      "priority": true,
+      "rsi": 45.5,
       "ma_label": "Bearish",
       "ma_bull": [
         false,
@@ -232,112 +197,146 @@
         false
       ],
       "pivots": {
-        "pp": "0.83392",
-        "r1": "0.83529",
-        "r2": "0.83649",
-        "s1": "0.83272",
-        "s2": "0.83135"
+        "pp": "0.93959",
+        "r1": "0.94193",
+        "r2": "0.94629",
+        "s1": "0.93523",
+        "s2": "0.93289"
       },
-      "note": "Trên PP, dưới tất cả MA, → chờ tín hiệu"
+      "note": "Dưới PP, dưới tất cả MA, → bias giảm",
+      "entry": "0.93748",
+      "sl": "0.94193",
+      "tp1": "0.93523"
+    },
+    {
+      "pair": "EURAUD",
+      "price": "1.65604",
+      "change_pct": 0.104,
+      "bias": "bull",
+      "priority": true,
+      "rsi": 57.9,
+      "ma_label": "Bullish",
+      "ma_bull": [
+        true,
+        true,
+        true
+      ],
+      "pivots": {
+        "pp": "1.65266",
+        "r1": "1.65782",
+        "r2": "1.66132",
+        "s1": "1.64916",
+        "s2": "1.64400"
+      },
+      "note": "Trên PP, tất cả MA hỗ trợ, → bias tăng",
+      "entry": "1.65604",
+      "sl": "1.64916",
+      "tp1": "1.65782"
+    },
+    {
+      "pair": "EURGBP",
+      "price": "0.83505",
+      "change_pct": 0.1715,
+      "bias": "bull",
+      "priority": false,
+      "rsi": 51.7,
+      "ma_label": "Mixed",
+      "ma_bull": [
+        true,
+        true,
+        false
+      ],
+      "pivots": {
+        "pp": "0.83397",
+        "r1": "0.83507",
+        "r2": "0.83648",
+        "s1": "0.83256",
+        "s2": "0.83146"
+      },
+      "note": "Sát R1, 2/3 MA hỗ trợ, → bias tăng",
+      "entry": "0.83505",
+      "sl": "0.83256",
+      "tp1": "0.83507"
     },
     {
       "pair": "EURSGD",
-      "price": "1.40363",
-      "change_pct": -0.1899,
+      "price": "1.40186",
+      "change_pct": 0.3608,
       "bias": "neutral",
       "priority": false,
-      "rsi": 45.6,
-      "ma_label": "Mixed",
+      "rsi": 45.8,
+      "ma_label": "Bearish",
       "ma_bull": [
         false,
-        true,
+        false,
         false
       ],
       "pivots": {
-        "pp": "1.40507",
-        "r1": "1.40890",
-        "r2": "1.41147",
-        "s1": "1.40250",
-        "s2": "1.39867"
+        "pp": "1.40031",
+        "r1": "1.40418",
+        "r2": "1.41157",
+        "s1": "1.39292",
+        "s2": "1.38905"
       },
-      "note": "Dưới PP, 1/3 MA hỗ trợ, → chờ tín hiệu"
+      "note": "Trên PP, dưới tất cả MA, đang tăng mạnh, → chờ tín hiệu"
     },
     {
       "pair": "EURJPY",
-      "price": "175.00",
-      "change_pct": -0.1982,
-      "bias": "neutral",
-      "priority": false,
-      "rsi": 57.0,
-      "ma_label": "Mixed",
+      "price": "174.27",
+      "change_pct": 0.1427,
+      "bias": "bear",
+      "priority": true,
+      "rsi": 42.9,
+      "ma_label": "Bearish",
       "ma_bull": [
-        true,
-        true,
+        false,
+        false,
         false
       ],
       "pivots": {
-        "pp": "175.17",
-        "r1": "175.78",
-        "r2": "176.22",
-        "s1": "174.73",
-        "s2": "174.12"
+        "pp": "174.50",
+        "r1": "175.05",
+        "r2": "176.07",
+        "s1": "173.48",
+        "s2": "172.93"
       },
-      "note": "Dưới PP, 2/3 MA hỗ trợ, → chờ tín hiệu"
+      "note": "Sát PP từ dưới, dưới tất cả MA, → bias giảm",
+      "entry": "174.27",
+      "sl": "175.05",
+      "tp1": "173.48"
     },
     {
       "pair": "GBPJPY",
-      "price": "209.79",
-      "change_pct": -0.2043,
-      "bias": "bull",
+      "price": "208.70",
+      "change_pct": -0.0355,
+      "bias": "bear",
       "priority": true,
-      "rsi": 60.6,
-      "ma_label": "Bullish",
+      "rsi": 41.1,
+      "ma_label": "Bearish",
       "ma_bull": [
-        true,
-        true,
-        true
+        false,
+        false,
+        false
       ],
       "pivots": {
-        "pp": "209.98",
-        "r1": "210.93",
-        "r2": "211.62",
-        "s1": "209.29",
-        "s2": "208.34"
+        "pp": "209.27",
+        "r1": "209.86",
+        "r2": "210.96",
+        "s1": "208.18",
+        "s2": "207.58"
       },
-      "note": "Dưới PP, tất cả MA hỗ trợ, RSI tích cực, → bias tăng",
-      "entry": "209.79",
-      "sl": "209.29",
-      "tp1": "210.93"
+      "note": "Dưới PP, dưới tất cả MA, → bias giảm",
+      "entry": "208.70",
+      "sl": "209.86",
+      "tp1": "208.18"
     },
     {
       "pair": "GBPAUD",
-      "price": "1.97601",
-      "change_pct": -0.1309,
-      "bias": "neutral",
-      "priority": false,
-      "rsi": 51.4,
-      "ma_label": "Mixed",
-      "ma_bull": [
-        false,
-        true,
-        true
-      ],
-      "pivots": {
-        "pp": "1.97833",
-        "r1": "1.98342",
-        "r2": "1.98800",
-        "s1": "1.97375",
-        "s2": "1.96866"
-      },
-      "note": "Dưới PP, 2/3 MA hỗ trợ, → chờ tín hiệu"
-    },
-    {
-      "pair": "XAUUSD",
-      "price": "3788.17",
-      "change_pct": -0.0917,
+      "price": "1.98316",
+      "change_pct": -0.0685,
       "bias": "bull",
       "priority": true,
-      "rsi": 53.5,
+      "rsi": 56.6,
       "ma_label": "Bullish",
       "ma_bull": [
         true,
@@ -345,16 +344,41 @@
         true
       ],
       "pivots": {
-        "pp": "3775.30",
-        "r1": "3830.26",
-        "r2": "3871.76",
-        "s1": "3733.80",
-        "s2": "3678.83"
+        "pp": "1.98183",
+        "r1": "1.98837",
+        "r2": "1.99222",
+        "s1": "1.97798",
+        "s2": "1.97144"
       },
       "note": "Trên PP, tất cả MA hỗ trợ, → bias tăng",
-      "entry": "3788.17",
-      "sl": "3733.80",
-      "tp1": "3830.26"
+      "entry": "1.98316",
+      "sl": "1.97798",
+      "tp1": "1.98837"
+    },
+    {
+      "pair": "XAUUSD",
+      "price": "3724.12",
+      "change_pct": 0.6817,
+      "bias": "bear",
+      "priority": true,
+      "rsi": 46.1,
+      "ma_label": "Bearish",
+      "ma_bull": [
+        false,
+        false,
+        false
+      ],
+      "pivots": {
+        "pp": "3748.69",
+        "r1": "3801.88",
+        "r2": "3905.66",
+        "s1": "3644.91",
+        "s2": "3591.71"
+      },
+      "note": "Sát PP từ dưới, dưới tất cả MA, đang tăng mạnh, → bias giảm",
+      "entry": "3724.12",
+      "sl": "3801.88",
+      "tp1": "3644.91"
     }
   ]
 }
